@@ -1,0 +1,11 @@
+2025-03-11_1000000__6.txt	  Number of steps:169266	 Steps accepted:54545	 acc = 0.32	min(-loglike) = 1390.18
+2025-03-11_1000000__3.txt	  Number of steps:167608	 Steps accepted:54075	 acc = 0.32	min(-loglike) = 1390.91
+2025-03-11_1000000__7.txt	  Number of steps:169375	 Steps accepted:54715	 acc = 0.32	min(-loglike) = 1390.48
+2025-03-11_1000000__4.txt	  Number of steps:166933	 Steps accepted:53745	 acc = 0.32	min(-loglike) = 1390.32
+2025-03-11_1000000__2.txt	  Number of steps:170052	 Steps accepted:54620	 acc = 0.32	min(-loglike) = 1390.75
+2025-03-11_1000000__1.txt	  Number of steps:167609	 Steps accepted:54270	 acc = 0.32	min(-loglike) = 1390.64
+2025-03-11_1000000__8.txt	  Number of steps:168940	 Steps accepted:54710	 acc = 0.32	min(-loglike) = 1389.75
+2025-03-11_1000000__5.txt	  Number of steps:169353	 Steps accepted:54160	 acc = 0.32	min(-loglike) = 1390.39
+--> Total    number    of    steps: 1349136
+--> Total number of accepted steps: 434840
+--> Minimum of -logLike           : 1389.75
